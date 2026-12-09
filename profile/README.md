@@ -28,6 +28,14 @@ Every project keeps [our seven values](https://github.com/TextorHQ/values/blob/m
 
 Agents can work by the values too. [ADOPTING.md](https://github.com/TextorHQ/values/blob/main/ADOPTING.md) has a block to paste into a project's `AGENTS.md`.
 
+### Licenses
+
+- **Services**, such as the Mordant server: [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html). Run it, change it and host it. If you offer a changed version as a service, share your changes.
+- **Libraries, SDKs and apps**, such as Loom and the Mordant apps: [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0), so you can build them into your own code.
+- **Writing**, such as the values and the blog: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Contributions come in under the [Developer Certificate of Origin](https://developercertificate.org), never a contributor license agreement, so Textor can't relicense your work. The names and logos stay Textor's.
+
 ### Find us
 
 [textorhq.com](https://textorhq.com) · [Blog](https://textorhq.com/blog/) · [hello@textorhq.com](mailto:hello@textorhq.com)
