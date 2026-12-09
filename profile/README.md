@@ -5,7 +5,7 @@
 
 ### A lab for what agents remember.
 
-Textor builds memory for AI agents as a set of open projects. Textor is the lab. The projects are what you use: each has its own name and its own code, and you can run any of them yourself.
+Textor builds memory for AI agents, and the parts that memory needs around it. Textor is the lab. The projects are what you use: each has its own name and its own code, and all of it is open source.
 
 *Textor* is Latin for "weaver."
 
@@ -14,19 +14,23 @@ Textor builds memory for AI agents as a set of open projects. Textor is the lab.
 | Project | What it is |
 |---|---|
 | [**Mordant**](https://github.com/TextorHQ/mordant) | A memory service for agents. Each person can see every memory an agent holds about them, and where it came from. [Docs](https://docs.mordant.app) |
-| [**Loom**](https://github.com/TextorHQ/loom) | The design system Textor and its projects share: tokens, components, rules and principles, for people and agents. |
-
-The next project starts here, in public, when there is something to run.
+| [**Loom**](https://github.com/TextorHQ/loom) | The design system Textor and its projects share: tokens, components, rules and principles, for people and agents. [Docs](https://loom.textorhq.com) |
+| [**Treadle**](https://github.com/TextorHQ/treadle) | Accounts, people, roles and sign-in for every Textor project, built on open standards. Planned. |
+| [**Architecture**](https://github.com/TextorHQ/architecture) | A live map of how the projects fit together, and which open source tools can stand in at each seam. [Explore it](https://textorhq.com/architecture/) |
 
 ### How we work
 
 Every project keeps [our seven values](https://github.com/TextorHQ/values/blob/main/VALUES.md). Three come first:
 
-- **Open by default.** Code, tests and results are public, failures too. When a part stays closed, we say which part and why.
-- **Run it anywhere.** On your machines, inside your company, or hosted by Textor. The two paid ways fund the open work.
+- **Open by default.** Every project is open source. Code, tests and results are public, failures too.
+- **Run it anywhere.** Every service runs on your machines, inside your company, or hosted by Textor. The two paid ways fund the open work. They pay for the running and the help, never for a feature.
 - **Memory belongs to its person.** They can see it, trace where it came from, and correct it.
 
 Agents can work by the values too. [ADOPTING.md](https://github.com/TextorHQ/values/blob/main/ADOPTING.md) has a block to paste into a project's `AGENTS.md`.
+
+### The pledge
+
+[The Textor pledge](https://textorhq.com/pledge/) puts our promises in writing: open source for good, paid work that never buys a feature, public prices, no training on your memories, and open books.
 
 ### Licenses
 
